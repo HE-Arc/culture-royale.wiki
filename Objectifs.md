@@ -18,9 +18,11 @@ Initialement, les questions seront à réponse libre ou à choix multiples. À t
 - Routine question-réponse (libre, QCM)
 - Classement mondial
 - Gestion d'utilisateurs anonymes
-- 
+- Attribution du score (% questions reussies)
+- Contenu renseigné par la communauté
 
 ## Objectifs Secondaires
-- Calcul & affichage de statistiques sur la ronde effectuée.
-- Suggestion de la dernière valeur mesurée & Mini-grid affichant les 3 dernières valeurs saisies.
-- Authentification biométrique pour empecher l'utilisation de l'application par un membre non-autorisé.
+- Mécanique multi-joueur avec format Battle Royale (necessite web socket)
+- Système de vie
+- Vérification de réponse avancées
+- Modération pour contenu communauté
