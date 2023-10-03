@@ -1,0 +1,10 @@
+Welcome to the culture-royale wiki!
+Analyse :
+* État de l'art
+* Objectifs
+* Spécifications détaillées
+
+Conception :
+* Maquette
+* Routes
+* Schéma relationnel
