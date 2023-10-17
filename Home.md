@@ -8,3 +8,6 @@ Conception :
 * Maquette
 * Routes
 * Schéma relationnel
+
+License : 
+* License
