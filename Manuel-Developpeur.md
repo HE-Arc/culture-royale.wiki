@@ -8,6 +8,8 @@
    - [QuizController](#quizcontroller)
    - [LobbyController](#lobbycontroller)
    - [PlayerController](#playercontroller)
+   - [QuestionController](#questioncontroller)
+   - [ScoreController](#scorecontroller)
 4. [Script Front-End (`quiz.js`)](#script-front-end-quizjs)
 5. [Conventions de Codage](#conventions-de-codage)
 6. [Déploiement et Maintenance](#déploiement-et-maintenance)
