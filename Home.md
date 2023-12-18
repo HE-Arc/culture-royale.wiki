@@ -6,8 +6,12 @@ Analyse :
 
 Conception :
 * [Maquette](Maquette)
-* Routes
-* Schéma relationnel
+* [Schéma de classes](https://github.com/HE-Arc/culture-royale/blob/main/docs/class_diagram.png)
+* [Routes](https://github.com/HE-Arc/culture-royale/blob/main/docs/route_diagram.png)
+* [Schéma relationnel](https://github.com/HE-Arc/culture-royale/blob/main/docs/model.png)
+
+Documentation : 
+* [Manuel Developpeur]()
 
 License : 
 * [License](License)
