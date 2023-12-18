@@ -11,7 +11,7 @@ Conception :
 * [Schéma relationnel](https://github.com/HE-Arc/culture-royale/blob/main/docs/model.png)
 
 Documentation : 
-* [Manuel Developpeur]()
+* [Manuel Developpeur](Manuel-Developpeur)
 
 License : 
 * [License](License)
