@@ -51,6 +51,8 @@ Le projet est structuré selon le modèle MVC (Modèle-Vue-Contrôleur), typique
 - `waiting(int $id)`: Affiche la page d'attente du lobby.$
 - `join(Request $request)`: Permet de rejoindre un lobby existant (store a en quelque sorte repris cette fonctionnalité, consultez les commentaires de code pour plus de details).
 
+##
+
 ### PlayerController
 
 `PlayerController` est responsable de la gestion des joueurs.
@@ -58,6 +60,8 @@ Le projet est structuré selon le modèle MVC (Modèle-Vue-Contrôleur), typique
 #### Méthodes Clés
 
 - `create()`: Affiche le formulaire de création d'un joueur.
+
+##
 
 ### QuestionController
 
@@ -68,6 +72,8 @@ Le projet est structuré selon le modèle MVC (Modèle-Vue-Contrôleur), typique
 - `store(Request $request)`: Permet de créer une question, si la requête contient tout les champs obligatoires.
 - `show(int $id), destroy(int $id), edit(int $id), update(Request $request, $id)`: Fonctions CRUD.
 
+##
+
 ### ScoreController
 
 `ScoreController` est responsable de l'affichage et du stockage des scores.
@@ -76,6 +82,8 @@ Le projet est structuré selon le modèle MVC (Modèle-Vue-Contrôleur), typique
 
 - `store(Request $request)`: permet de stocker le score d'un joueur.
 - `index()`: Recupère les 100 meilleurs scores pour l'affichage du top mondial.
+
+##
 
 ## Script Front-End (`quiz.js`)
 
