@@ -1,3 +1,3 @@
 # License
 
-Il est prevu d'utiliser la license GPLv2 pour notre projet.
+Il est prevu d'utiliser la license GPLv3 pour notre projet.
