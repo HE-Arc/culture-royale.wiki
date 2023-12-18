@@ -39,6 +39,8 @@ Le projet est structuré selon le modèle MVC (Modèle-Vue-Contrôleur), typique
 - `end(Request $request)`: Gère la fin du quiz et affiche les résultats.
 - `submitAnswer(Request $request)`: validation de la réponse (avec un split, tout en lowercase). S'occupe aussi de chercher la prochaine question.
 
+##
+
 ### LobbyController
 
 `LobbyController` s'occupe de la gestion des lobbies de joueurs.
