@@ -12,6 +12,7 @@ Conception :
 
 Documentation : 
 * [Manuel Developpeur](Manuel-Developpeur)
+* [Presentation](https://hearc365-my.sharepoint.com/:p:/g/personal/jonas_fluckiger_he-arc_ch/ETzl_Xn-2M5HqxZTJ4zAwWwBHqCFrCqPD_b4k3vlE1hJYw?e=Dkk8cd)
 
 License : 
 * [License](License)
